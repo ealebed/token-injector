@@ -32,7 +32,7 @@ RUN make
 #
 # ------ get latest CA certificates
 #
-FROM alpine:3.24 as certs
+FROM alpine:3.25 as certs
 RUN apk --update add ca-certificates
 
 #
