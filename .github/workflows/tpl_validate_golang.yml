@@ -54,7 +54,7 @@ jobs:
 
       - name: 'golangci lint (token-injector)'
         if: steps.changes-token-injector.outputs.src == 'true'
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ env.GOLANGCI_LINT_VERSION }}
           working-directory: cmd/token-injector
@@ -62,7 +62,7 @@ jobs:
 
       - name: 'golangci lint (token-injector-webhook)'
         if: steps.changes-token-injector-webhook.outputs.src == 'true'
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ env.GOLANGCI_LINT_VERSION }}
           working-directory: cmd/token-injector-webhook
